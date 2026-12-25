@@ -772,6 +772,40 @@ strong {
     white-space: nowrap;
 }
 
+.toolbox {
+    margin-top: 1.6rem;
+    padding: 1.2rem 1.3rem;
+    border: 1px solid var(--panel-border);
+    border-radius: 16px;
+    background: rgba(15, 23, 42, 0.4);
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+
+.toolbox-title {
+    font-family: 'Fira Code', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent-amber);
+}
+
+.toolbox-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+}
+
+.toolbox-cat {
+    min-width: 62px;
+    font-family: 'Fira Code', monospace;
+    font-size: 0.62rem;
+    letter-spacing: 0.08em;
+    color: var(--font-color-2nd);
+}
+
 .pill-row {
     display: flex;
     flex-wrap: wrap;
@@ -1069,6 +1103,51 @@ strong {
     font-style: italic;
     text-align: right;
     max-width: 260px;
+}
+
+.role-milestones {
+    margin-top: 1.4rem;
+    padding: 1rem 1.1rem;
+    border: 1px solid var(--panel-border);
+    border-radius: 14px;
+    background: rgba(15, 23, 42, 0.4);
+}
+
+.role-milestones-title {
+    font-family: 'Fira Code', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent-amber);
+    margin-bottom: 0.7rem;
+}
+
+.role-milestones-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.8rem;
+}
+
+.milestone {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.milestone-value {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1;
+    background: var(--gradient-text);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.milestone-label {
+    font-size: 0.75rem;
+    color: var(--font-color-2nd);
 }
 
 .earlier {
